@@ -1,5 +1,5 @@
 README.md
-# EdvanceAI Education Tool
+# AdvanceAI Education Tool
 
 A modern, responsive AI education tool featuring a sleek UI built with CustomTkinter and PyQt6. This application provides an immersive learning experience for various AI models.
 
